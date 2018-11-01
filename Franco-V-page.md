@@ -1,1 +1,0 @@
-![](http://www.astrofili-vittorioveneto.it/wp-content/uploads/2014/06/vazza_simulazioni_1.png)
