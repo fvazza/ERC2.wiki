@@ -1,6 +1,7 @@
+![i](https://www.interris.it/img800-scoperti-dei-campi-magnetici-dopo-il-big-bang-133732.png)
+
 Welcome to the ERC2 wiki!
 
-Test Test 
 
 Here is the link of active pages:
 
