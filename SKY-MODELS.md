@@ -1,4 +1,4 @@
-
+### SKY MODELS
 Here below it is possible to download our fits files containing the sky models generated with our MHD runs.
 They are meant to represent large areas of the sky and can be used for testing of survey strategies with radio telescopes.
 Each set of sky models contains the predicted radio emission for different magnetic field models, at the reference frequency of 110 Mhz. 
@@ -16,9 +16,7 @@ High-resolution, small volume
  
  
  
- 
-From z=0 to z=1, cosmological seeding, 24003 CHRONOS++ largest run. 
- 
+### LINES OF SIGHTS
 100 random line of sights extracted from a 2003 Mpc3 (comoving) volume simulated with 24003 cells and DM particles (for a comoving resolution of 83.3kpc/cell). 
 Each line of sight is a tabulated list of values written in a formatted way: redshift, electrons density [g/cm^3], DM density [g/cm^3],T[K],Bx[G],By[G],Bz[G],Btot[G]. All fields are in comoving units. The x-component of magnetic fiels is the one that runs along the line of sight. 
 The simulation is non-radiative. The magnetic field is initialised at z=50 to B0=1e-9G (comoving), uniformly in all directions. 
