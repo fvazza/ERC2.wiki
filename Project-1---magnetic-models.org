@@ -1,4 +1,4 @@
-Here is the link to available magnetic field models.
+Here below are the external link (via B2share) to available magnetic field models.
 
 [[https://b2share.eudat.eu/records/cf49996d869540b6aefc9a06ee5082f5][PRIMORDIAL MODELS]]
 
