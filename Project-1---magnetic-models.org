@@ -1,1 +1,7 @@
-Here is the link to available magnetic field models 
+Here is the link to available magnetic field models.
+
+[[https://b2share.eudat.eu/records/cf49996d869540b6aefc9a06ee5082f5][PRIMORDIAL MODELS]]
+
+[[https://b2share.eudat.eu/records/1b3b57a62ea64e2d8d48c3fca5ddd39d][ASTROPHYSICAL SEEDING MODELS]]
+
+[[https://b2share.eudat.eu/records/d647ba025b5144d79b8bcfd3bb8053c7][SUBGRID DYNAMO MODEL]]
