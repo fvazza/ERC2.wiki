@@ -9,7 +9,9 @@ High-resolution, small volume
  Details:Box size= 50 Mpc (comoving)resolution=20.8 kpc (comoving)2400^3 cells
  
 [z=0.0](https://b2share.eudat.eu/api/files/902ef853-bc37-4f18-97d8-e53202073af8/_radio_2Jy_06_hb.fits)
+
 [z=0.5] (https://b2share.eudat.eu/api/files/902ef853-bc37-4f18-97d8-e53202073af8/_radio_2Jy_05_hb.fits)
+
 [z=1.0] (https://b2share.eudat.eu/api/files/902ef853-bc37-4f18-97d8-e53202073af8/_radio_2Jy_04_hb.fits)
  
  
