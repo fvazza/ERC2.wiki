@@ -5,3 +5,5 @@ Here below are the external link (via B2share) to available magnetic field model
 [[https://b2share.eudat.eu/records/1b3b57a62ea64e2d8d48c3fca5ddd39d][ASTROPHYSICAL SEEDING MODELS]]
 
 [[https://b2share.eudat.eu/records/d647ba025b5144d79b8bcfd3bb8053c7][SUBGRID DYNAMO MODEL]]
+
+A collection of Julia scripts for simple analysis is available [[https://github.com/FrancoVazza/JULIA][here]]
